@@ -2,7 +2,7 @@
 
 **SEDA Browser** — браузер для Android и Windows x64. На Android можно группировать вкладки и узнавать страницы по миниатюрам. На Windows можно искать открытые вкладки по названию или адресу и переключаться между ними с клавиатуры. Собственный **SEDA Engine** на Rust доступен для тестирования на обеих платформах.
 
-[Скачать последнюю бета-версию](https://github.com/Salt2221/Seda-Browser/releases/latest) · [Сообщить об ошибке](https://github.com/Salt2221/Seda-Browser/issues/new)
+[Официальный сайт проекта](https://sedainnovations.ru/browser.html) · [Скачать последнюю бета-версию](https://github.com/Salt2221/Seda-Browser/releases/latest) · [Сообщить об ошибке](https://github.com/Salt2221/Seda-Browser/issues/new)
 
 Здесь публикуются готовые сборки и списки изменений. Исходный код браузера закрыт.
 
@@ -18,7 +18,7 @@
 
 1. Установите [.NET 8 Desktop Runtime x64](https://dotnet.microsoft.com/en-us/download/dotnet/8.0).
 2. Скачайте ZIP для Windows x64 из [последнего релиза](https://github.com/Salt2221/Seda-Browser/releases/latest) и полностью распакуйте архив.
-3. Откройте `Start SEDA Browser.cmd`. Этот файл запускает экспериментальный SEDA Engine.
+3. Откройте `Start SEDA Browser.cmd`. Для запуска экспериментального SEDA Engine в версии 1.27 передайте `--owned-engine`, как указано в описании релиза.
 
 ## Интерфейс
 
@@ -45,4 +45,4 @@ SEDA Engine использует Rust для обработки HTML, стиле
 
 ## English
 
-SEDA Browser is a beta web browser for Android and Windows x64. Android includes tab groups and page previews. Windows includes a keyboard-driven tab switcher. Android uses the system WebView by default. The Windows ZIP launches the experimental Rust-based SEDA Engine, which you can also try from the Android page menu. Use the public release page to download signed Android APKs or the Windows ZIP and verify the file with SHA-256. [Latest release](https://github.com/Salt2221/Seda-Browser/releases/latest)
+SEDA Browser is a beta web browser for Android and Windows x64. Android includes tab groups and page previews. Windows includes a keyboard-driven tab switcher. Android uses the system WebView by default. For Windows release 1.27, pass `--owned-engine` to launch the experimental Rust-based SEDA Engine; on Android, try it from the page menu. Use the public release page to download signed Android APKs or the Windows ZIP and verify the file with SHA-256. [Project website](https://sedainnovations.ru/browser.html) · [Latest release](https://github.com/Salt2221/Seda-Browser/releases/latest)
