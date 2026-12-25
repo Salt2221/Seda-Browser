@@ -16,9 +16,9 @@
 
 ### Windows x64
 
-1. Установите [.NET 8 Desktop Runtime x64](https://dotnet.microsoft.com/en-us/download/dotnet/8.0).
+1. Для Windows-сборки 1.27 требуется [.NET 8 Desktop Runtime x64](https://dotnet.microsoft.com/en-us/download/dotnet/8.0). Это устаревшая зависимость данной бета-версии; используйте её для тестирования, а не для повседневной работы.
 2. Скачайте ZIP для Windows x64 из [последнего релиза](https://github.com/Salt2221/Seda-Browser/releases/latest) и полностью распакуйте архив.
-3. Откройте `Start SEDA Browser.cmd`. Для запуска экспериментального SEDA Engine в версии 1.27 передайте `--owned-engine`, как указано в описании релиза.
+3. Откройте `Start SEDA Browser.cmd`. В Windows-сборке 1.27 штатный запуск уже включает экспериментальный SEDA Engine: файл запуска содержит `--owned-engine`. Отдельно передавать этот параметр не требуется.
 
 ## Интерфейс
 
@@ -45,4 +45,4 @@ SEDA Engine использует Rust для обработки HTML, стиле
 
 ## English
 
-SEDA Browser is a beta web browser for Android and Windows x64. Android includes tab groups and page previews. Windows includes a keyboard-driven tab switcher. Android uses the system WebView by default. For Windows release 1.27, pass `--owned-engine` to launch the experimental Rust-based SEDA Engine; on Android, try it from the page menu. Use the public release page to download signed Android APKs or the Windows ZIP and verify the file with SHA-256. [Project website](https://sedainnovations.ru/browser.html) · [Latest release](https://github.com/Salt2221/Seda-Browser/releases/latest)
+SEDA Browser is a beta web browser for Android and Windows x64. Android includes tab groups and page previews. Windows includes a keyboard-driven tab switcher. Android uses the system WebView by default. In the Windows 1.27 beta, the bundled `Start SEDA Browser.cmd` launcher already enables the experimental Rust-based SEDA Engine. The Windows ZIP requires .NET 8 Desktop Runtime x64 as a legacy beta prerequisite. On Android, try SEDA Engine from the page menu. Use the public release page to download signed Android APKs or the Windows ZIP and verify the file with SHA-256. [Project website](https://sedainnovations.ru/browser-en.html) · [Latest release](https://github.com/Salt2221/Seda-Browser/releases/latest)
